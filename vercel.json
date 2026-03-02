@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/news-sync",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "path": "/api/cron/marketplace-expire",
+      "schedule": "5 1 * * *"
+    }
+  ]
+}
